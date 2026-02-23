@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PPWL3 Tailwind Praktikum 3.b</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="p-6">
+
+    <h1 class="text-3xl font-bold text-blue-600 mb-6">Tailwind Box Model</h1>
+
+    <!-- Tombol contoh -->
+    <button class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 mb-8">
+        Simpan
+    </button>
+
+    <!-- Diagram Box Model -->
+    <div class="m-6 border-4 border-orange-300 p-4 relative">
+        <!-- Outline -->
+        <div class="absolute inset-0 -m-2 outline outline-2 outline-yellow-500 pointer-events-none"></div>
+
+        <!-- Border -->
+        <div class="border-2 border-yellow-400 p-4">
+            <!-- Padding -->
+            <div class="p-4 bg-green-200">
+                <!-- Content -->
+                <div class="bg-blue-200 p-2">
+                    Content: Teks atau elemen lain di sini
+                </div>
+            </div>
+        </div>
+        <p class="mt-2 text-sm text-gray-700">
+            <strong>Outline:</strong> Garis di luar border yang tidak menempati ruang, sehingga tidak menggeser elemen lain.
+        </p>
+    </div>
+
+</body>
+</html>

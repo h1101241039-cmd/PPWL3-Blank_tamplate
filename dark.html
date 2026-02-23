@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id" class="dark"> <!-- Tambahkan class "dark" untuk enable dark mode -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark Mode Example</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Optional: Custom Tailwind config -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class', // enable manual dark mode via class
+    }
+  </script>
+</head>
+<body class="bg-white dark:bg-sky-900">
+
+  <!-- Button Example dengan Dark Mode -->
+  <div class="h-screen flex items-center justify-center">
+    <button class="font-extrabold bg-blue-400 text-white p-5 rounded 
+                   dark:bg-red-100 dark:text-red-800 
+                   hover:bg-blue-500 dark:hover:bg-red-200 
+                   focus:outline-none focus:ring-4 focus:ring-red-600 transition">
+      Focus on me
+    </button>
+  </div>
+
+  <!-- Custom Tab Component Example -->
+  <div class="w-full max-w-md mx-auto mt-10">
+    <div class="flex border-b border-gray-300 dark:border-gray-600">
+      <!-- Active Tab -->
+      <button class="px-4 py-2 text-sm font-medium border-b-2 border-blue-500 text-blue-600 dark:text-red-100">
+        Tab 1
+      </button>
+
+      <!-- Inactive Tabs -->
+      <button class="px-4 py-2 text-sm font-medium border-b-2 border-transparent text-gray-500 hover:text-blue-600 hover:border-blue-300 dark:text-gray-400 dark:hover:text-red-200 dark:hover:border-red-300 transition">
+        Tab 2
+      </button>
+
+      <button class="px-4 py-2 text-sm font-medium border-b-2 border-transparent text-gray-500 hover:text-blue-600 hover:border-blue-300 dark:text-gray-400 dark:hover:text-red-200 dark:hover:border-red-300 transition">
+        Tab 3
+      </button>
+    </div>
+  </div>
+
+</body>
+</html>
